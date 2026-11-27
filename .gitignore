@@ -1,0 +1,7 @@
+.env
+.venv/
+prices.db
+pages/
+__pycache__/
+tracker.log
+Claude outputs/

@@ -1,0 +1,41 @@
+{
+  "products": [
+    {
+      "model": "ASUS Prime GeForce RTX 5070 Ti OC Edition 16GB",
+      "sku": "PRIME-RTX5070TI-O16G",
+      "msrp": 749.00,
+      "msrp_source": "NVIDIA GeForce RTX 5070 Ti launch price (nvidia.com)",
+      "pages": [
+        {
+          "store": "Newegg",
+          "url": "https://www.newegg.com/asus-prime-rtx5070ti-o16g-geforce-rtx-5070-ti-16gb-graphics-card-triple-fans/p/N82E16814126756"
+        },
+        {
+          "store": "Best Buy",
+          "url": "https://www.bestbuy.com/product/asus-prime-nvidia-geforce-rtx-5070-ti-oc-edition-16gb-gddr7-pci-express-5-0-graphics-card-black/JJGGLHJX4K",
+          "note": "default listing: whichever seller Best Buy features"
+        },
+        {
+          "store": "Best Buy",
+          "url": "https://www.bestbuy.com/product/asus-prime-nvidia-geforce-rtx-5070-ti-oc-edition-16gb-gddr7-pci-express-5-0-graphics-card-black/JJGGLHJX4K/sku/6614742",
+          "note": "the listing sold by Best Buy itself"
+        },
+        {
+          "store": "Amazon",
+          "url": "https://www.amazon.com/dp/B0DVGVZZYY",
+          "asin": "B0DVGVZZYY"
+        },
+        {
+          "store": "Micro Center",
+          "url": "https://www.microcenter.com/product/690048/asus-nvidia-geforce-rtx-5070-ti-prime-overclocked-triple-fan-16gb-gddr7-pcie-50-graphics-card?storeid=205",
+          "note": "storeid picks the store for price and stock (205 = Phoenix); change it to your nearest store"
+        },
+        {
+          "store": "B&H Photo",
+          "url": "https://www.bhphotovideo.com/c/product/1875968-REG/asus_prime_rtx5070ti_o16ging_geforce_rtx_5070_ti.html",
+          "render": true
+        }
+      ]
+    }
+  ]
+}
