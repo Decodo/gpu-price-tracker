@@ -1,5 +1,9 @@
 # GPU price tracker
 
+<p align="center">
+  <a href="https://dashboard.decodo.com/web-data/pricing?utm_source=github&utm_medium=social&utm_campaign=github-research"><img src="https://github.com/user-attachments/assets/233d4e4e-8f64-4179-a32e-a4b9cf78137f" alt="Decodo Web Data API" /></a>
+</p>
+
 A small Python scraper that tracks graphics card prices and stock across the biggest US GPU
 stores: Newegg, Best Buy, Amazon, Micro Center and B&H Photo. Each run fetches every product page
 through the [Decodo Web Data API](https://decodo.com/), pulls out every seller's offer, saves it to
