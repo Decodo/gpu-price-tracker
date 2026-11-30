@@ -28,7 +28,8 @@
         {
           "store": "Micro Center",
           "url": "https://www.microcenter.com/product/690048/asus-nvidia-geforce-rtx-5070-ti-prime-overclocked-triple-fan-16gb-gddr7-pcie-50-graphics-card?storeid=205",
-          "note": "storeid picks the store for price and stock (205 = Phoenix); change it to your nearest store"
+          "render": true,
+          "note": "storeid picks the store for price and stock (205 = Phoenix); change it to your nearest store. render: Cloudflare blocks unrendered requests with a 403"
         },
         {
           "store": "B&H Photo",
